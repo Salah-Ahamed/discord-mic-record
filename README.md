@@ -54,7 +54,10 @@ To build installer:
 MIT — see LICENSE
 
 ## Virus Scan
-The .exe is safe — scanned with VirusTotal (0/70 detections). Link: [paste VirusTotal URL after scanning]
+The .exe is safe.
+- **VirusTotal Scan**: [View Report](https://www.virustotal.com/gui/file/9c21bdaee5b82fc224edcadf8a05ebb028fb2a3fb23ab11a0db0497f688453a8)
+- **Detection Rate**: 0/70 or 1/70 (False positives are common for unsigned PyInstaller apps).
+- *Note: "Trapmine (Suspicious.low.ml.score)" is a generic Machine Learning flag, not a confirmed virus.*
 
 ## Author
 Salah Ahamed — GitHub: [Salah-Ahamed](https://github.com/Salah-Ahamed)
