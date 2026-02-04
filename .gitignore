@@ -1,0 +1,46 @@
+# Python / Venv
+venv/
+env/
+*.venv
+*.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+*.pyzw
+
+# PyInstaller / Builds
+build/
+dist/
+*.spec
+
+# Temp / Cache
+*.tmp
+*.bak
+*.swp
+*.log
+*.cache
+.pytest_cache/
+.ruff_cache/
+
+# Built binaries (upload to Releases instead)
+*.exe
+*.dll
+*.so
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Project-specific (your build scripts)
+# Project-specific
+# We keep these ignored to save space (users should download them)
+ffmpeg.exe
+ffprobe.exe
